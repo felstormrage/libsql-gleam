@@ -1,0 +1,8 @@
+*.beam
+*.ez
+/build
+erl_crash.dump
+/native/libsql_nif/target
+/priv/*.so
+/priv/*.dylib
+/priv/*.dll
